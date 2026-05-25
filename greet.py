@@ -1,7 +1,7 @@
 def greet(name: str) -> str:
     """Return a greeting message for the given name."""
     if not name or not name.strip():
-        raise ValueError("Name must not be emtpy")
+        raise ValueError("Name must not be empty")
     return f"Hello, {name.strip()}!"
 
 
